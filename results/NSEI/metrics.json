@@ -1,0 +1,87 @@
+{
+  "ticker": "^NSEI",
+  "best_checkpoint": {
+    "score": 1.0866797668199413,
+    "seed": 1,
+    "episode": 220
+  },
+  "transaction_cost": 0.0015,
+  "trained_seconds": 90.9,
+  "periods": {
+    "train": {
+      "start": "2010-10-19",
+      "end": "2021-12-31",
+      "days": 2742,
+      "agent": {
+        "total_return_pct": 11621.891295542087,
+        "cagr_pct": 54.93466026016427,
+        "sharpe": 3.326758470302984,
+        "max_drawdown_pct": -8.82526933554011,
+        "final_value": 11721891.295542087,
+        "costs_paid": 1556052.69156062,
+        "trades": 472,
+        "time_in_market_pct": 68.87997081357169
+      },
+      "buy_and_hold": {
+        "total_return_pct": 187.49224804782267,
+        "cagr_pct": 10.19184334132406,
+        "sharpe": 0.6433970063638609,
+        "max_drawdown_pct": -38.439852452742116,
+        "final_value": 287492.2480478227,
+        "costs_paid": 150.0,
+        "trades": 1,
+        "time_in_market_pct": 100.0
+      }
+    },
+    "validation": {
+      "start": "2022-01-03",
+      "end": "2022-12-30",
+      "days": 248,
+      "agent": {
+        "total_return_pct": 13.907311328750428,
+        "cagr_pct": 14.146795406733403,
+        "sharpe": 1.0866797668199413,
+        "max_drawdown_pct": -12.545913237778928,
+        "final_value": 113907.31132875042,
+        "costs_paid": 6144.819492144787,
+        "trades": 39,
+        "time_in_market_pct": 71.25506072874494
+      },
+      "buy_and_hold": {
+        "total_return_pct": 2.5669541146306374,
+        "cagr_pct": 2.6088920739104626,
+        "sharpe": 0.23638890227308623,
+        "max_drawdown_pct": -16.46593406030693,
+        "final_value": 102566.95411463064,
+        "costs_paid": 150.0,
+        "trades": 1,
+        "time_in_market_pct": 100.0
+      }
+    },
+    "test": {
+      "start": "2023-01-02",
+      "end": "2026-12-11",
+      "days": 972,
+      "agent": {
+        "total_return_pct": 22.354166681546992,
+        "cagr_pct": 5.369756327890296,
+        "sharpe": 0.54855705895134,
+        "max_drawdown_pct": -22.606870501359143,
+        "final_value": 122354.166681547,
+        "costs_paid": 27757.5822956065,
+        "trades": 146,
+        "time_in_market_pct": 67.14727085478887
+      },
+      "buy_and_hold": {
+        "total_return_pct": 42.23377006822082,
+        "cagr_pct": 9.563872103914761,
+        "sharpe": 0.7764508623311122,
+        "max_drawdown_pct": -15.766678303740733,
+        "final_value": 142233.77006822082,
+        "costs_paid": 150.0,
+        "trades": 1,
+        "time_in_market_pct": 100.0
+      }
+    }
+  }
+}

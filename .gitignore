@@ -1,0 +1,10 @@
+# virtualenv
+.venv/
+__pycache__/
+*.pyc
+
+# price history is downloaded from Yahoo Finance by fetch_data.py, not shipped
+data/
+
+# stray images that are not part of the project
+*.png
