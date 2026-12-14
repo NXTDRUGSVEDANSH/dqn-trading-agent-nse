@@ -106,6 +106,13 @@ div[role="radiogroup"] label {{ color: {DIM}; }}
 """
 
 
+# Markdown ends an HTML block at the first blank line, and treats a line
+# indented four spaces or more as a code block. Either one cuts a <style> tag
+# in half and prints the remainder on the page as text. Strip indentation and
+# blank lines so the CSS always arrives as one contiguous HTML block.
+CSS = "\n".join(l.strip() for l in CSS.splitlines() if l.strip())
+
+
 def plotly_layout(height, title=None):
     """Chart chrome that matches the board: dark, hairline grid, no box."""
     return dict(
